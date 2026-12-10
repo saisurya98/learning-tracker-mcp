@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "learning-tracker": {
+      "type": "stdio",
+      "command": "/Users/saisuryagorrepati/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/Users/saisuryagorrepati/Documents/Sai Surya /MCP project",
+        "run",
+        "learning-tracker"
+      ]
+    }
+  }
+}
